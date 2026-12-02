@@ -1,0 +1,39 @@
+{
+	"FileVersion": 3,
+	"Version": 8,
+	"VersionName": "0.4.0",
+	"FriendlyName": "UEDABTool",
+	"Description": "Place pillars, link them, and get walls with doors and windows, presets, room volumes, undo and a bake to static meshes that keeps material slots.",
+	"Category": "Editor",
+	"CreatedBy": "hutler",
+	"CreatedByURL": "",
+	"DocsURL": "https://github.com/hutler/UEDABTool#readme",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"EngineVersion": "5.8.0",
+	"CanContainContent": true,
+	"IsBetaVersion": true,
+	"Installed": true,
+	"Modules": [
+		{
+			"Name": "UEDABTool",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "UEDABToolEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "GeometryScripting",
+			"Enabled": true
+		},
+		{
+			"Name": "MeshModelingToolset",
+			"Enabled": true
+		}
+	]
+}
